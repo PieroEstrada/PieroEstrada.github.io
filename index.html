@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Piero Estrada · Desarrollador web full stack</title>
+    <meta name="description" content="Piero Estrada, desarrollador web full stack en Lima, Perú. Construyo sistemas de gestión en PHP y MySQL que operan en producción." />
+    <meta name="theme-color" content="#07050f" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="canonical" href="https://pieroestrada.github.io/" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://pieroestrada.github.io/" />
+    <meta property="og:title" content="Piero Estrada · Desarrollador web full stack" />
+    <meta property="og:description" content="Construyo sistemas de gestión en PHP y MySQL que operan en producción." />
+    <meta property="og:locale" content="es_PE" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta name="twitter:title" content="Piero Estrada · Desarrollador web full stack" />
+    <meta name="twitter:description" content="Construyo sistemas de gestión en PHP y MySQL que operan en producción." />
+    <!--og-image-->
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Piero Estrada",
+        "url": "https://pieroestrada.github.io/",
+        "image": "https://pieroestrada.github.io/img/piero.webp",
+        "jobTitle": "Desarrollador web full stack",
+        "address": { "@type": "PostalAddress", "addressLocality": "Lima", "addressCountry": "PE" },
+        "sameAs": ["https://github.com/PieroEstrada", "https://linkedin.com/in/piero-estrada-2305"]
+      }
+    </script>
+    <script>
+      // Antes del primer pintado: marca que hay JS y decide si se muestra el preloader
+      // (solo la primera visita de la sesión y sin reduced motion).
+      (function (d) {
+        var r = d.documentElement;
+        r.classList.add('js');
+        try {
+          if (!sessionStorage.getItem('pe-intro') && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            r.classList.add('preload');
+            sessionStorage.setItem('pe-intro', '1');
+          }
+        } catch (e) {}
+        // Si el JS principal no llega a cargar, el contenido no se queda oculto.
+        setTimeout(function () {
+          if (!r.classList.contains('app-ready')) r.classList.add('no-reveal');
+        }, 3000);
+      })(document);
+    </script>
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <div class="preloader" aria-hidden="true">
+      <div class="preloader-mark">&lt;/&gt;</div>
+      <div class="preloader-bar"><i></i></div>
+    </div>
+    <a href="#main" id="skip-link" class="sr-only-focusable fixed left-4 top-3 z-[70] rounded-lg bg-accent px-4 py-2 font-semibold text-white">Saltar al contenido</a>
+    <div class="bg-ambient" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-noise" aria-hidden="true"></div>
+    <div class="spotlight" aria-hidden="true"></div>
+
+    <header class="site-header" id="site-header"><!--ssr:header--></header>
+    <main id="main" tabindex="-1"><!--ssr:main--></main>
+    <footer id="site-footer"><!--ssr:footer--></footer>
+    <div id="palette-root"><!--ssr:palette--></div>
+  </body>
+</html>
