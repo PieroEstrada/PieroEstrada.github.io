@@ -9,6 +9,7 @@ import { renderExperience } from './experience.js';
 import { renderStack } from './stack.js';
 import { renderProcess } from './process.js';
 import { renderAbout } from './about.js';
+import { renderCertifications } from './certifications.js';
 import { renderContact } from './contact.js';
 import { renderPalette } from '../components/palette.js';
 
@@ -20,6 +21,7 @@ const SECTIONS = [
   renderStack,
   renderProcess,
   renderAbout,
+  renderCertifications,
   renderContact,
 ];
 

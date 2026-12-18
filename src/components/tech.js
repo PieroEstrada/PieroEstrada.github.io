@@ -27,6 +27,13 @@ import {
   siOpenjdk,
   siCplusplus,
   siKotlin,
+  siWoocommerce,
+  siFirebase,
+  siChartdotjs,
+  siCpanel,
+  siXampp,
+  siTensorflow,
+  siScikitlearn,
 } from 'simple-icons';
 import { esc } from '../lib/dom.js';
 
@@ -42,15 +49,20 @@ const MAP = [
   ['Bootstrap', siBootstrap],
   ['Tailwind', siTailwindcss],
   ['React', siReact],
+  ['Chart.js', siChartdotjs],
   ['MySQL', siMysql],
   ['MongoDB', siMongodb],
   ['PostgreSQL', siPostgresql],
+  ['Firebase', siFirebase],
   ['WordPress', siWordpress],
   ['Elementor', siElementor],
+  ['WooCommerce', siWoocommerce],
   ['GitHub', siGithub],
   ['Git', siGit],
   ['npm', siNpm],
   ['Postman', siPostman],
+  ['cPanel', siCpanel],
+  ['XAMPP', siXampp],
   ['Google Ads', siGoogleads],
   ['Python', siPython],
   ['Vue', siVuedotjs],
@@ -58,6 +70,8 @@ const MAP = [
   ['Java', siOpenjdk],
   ['C++', siCplusplus],
   ['Kotlin', siKotlin],
+  ['TensorFlow', siTensorflow],
+  ['scikit-learn', siScikitlearn],
 ];
 
 // Monogramas para lo que no tiene ícono de marca.
@@ -70,6 +84,7 @@ const MONO = {
   HostGator: 'HG',
   Composer: 'CMP', // el ícono oficial pesa ~40 KB: no compensa
   'Power BI': 'BI',
+  PhpWord: 'DOC', // PhpWord / FPDF: generación de documentos Word y PDF
 };
 
 const tooDark = (hex) => {

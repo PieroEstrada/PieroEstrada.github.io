@@ -10,7 +10,7 @@ export const links = {
   cv: '/cv-piero-estrada.pdf',
 };
 
-const SECTION_IDS = ['proyectos', 'experiencia', 'stack', 'sobre-mi', 'contacto'];
+const SECTION_IDS = ['proyectos', 'experiencia', 'stack', 'sobre-mi', 'certificaciones', 'contacto'];
 
 const es = {
   meta: {
@@ -22,7 +22,7 @@ const es = {
 
   ui: {
     skip: 'Saltar al contenido',
-    nav: ['Proyectos', 'Experiencia', 'Stack', 'Sobre mí', 'Contacto'].map((label, i) => ({
+    nav: ['Proyectos', 'Experiencia', 'Stack', 'Sobre mí', 'Certificaciones', 'Contacto'].map((label, i) => ({
       id: SECTION_IDS[i],
       label,
     })),
@@ -65,7 +65,7 @@ const es = {
   },
 
   hero: {
-    eyebrow: 'Lima, Perú · Disponible para posiciones remotas',
+    eyebrow: 'Lima, Perú · Disponibilidad inmediata · Remoto, híbrido o presencial',
     // El h1 accesible es "Piero Estrada. Desarrollador web full stack."; el nombre grande es solo visual.
     name: ['Piero', 'Estrada'],
     role: 'Desarrollador web full stack',
@@ -127,7 +127,7 @@ const es = {
     items: [
       { value: '900+', count: { to: 900, suffix: '+' }, text: 'archivos PHP en un ERP usado por ~15 personas' },
       { value: 'Hasta 1 semana → al instante', text: 'en la generación de informes técnicos' },
-      { value: '1.er puesto', text: 'de ingreso en la Facultad de Ciencias, UNI (admisión 2019-1)' },
+      { value: '3+', count: { to: 3, suffix: '+' }, text: 'años desarrollando sistemas en PHP y MySQL' },
     ],
   },
 
@@ -364,16 +364,16 @@ const es = {
       {
         period: 'Nov 2023 – Ago 2025',
         org: 'E-SYSTEM TIC PERU',
-        role: 'Full Stack Developer',
-        text: 'Responsable del equipo de desarrollo (2 desarrolladores).',
-        tags: ['Liderazgo técnico', 'Full stack', 'ERP'],
+        role: 'Full Stack Developer – Responsable del equipo de desarrollo',
+        text: 'Lideré la evolución del sistema de almacén a un ERP a medida para Operaciones, RRHH, SGI, Sistemas, Logística y Gerencia, dirigiendo a 2 desarrolladores y trabajando en sprints. Automaticé los informes técnicos de mantenimiento (de hasta una semana a generarse al instante), desarrollé asistencia con GPS (MySQL + Firebase), mesa de ayuda con indicadores y dashboard gerencial.',
+        tags: ['Liderazgo técnico', 'ERP', 'Sprints', 'PHP'],
       },
       {
         period: 'Ene 2023 – Oct 2023',
         org: 'E-SYSTEM TIC PERU',
-        role: 'Desarrollador Web',
-        text: 'Sistema de gestión de almacén para unos 15 usuarios, con registro y consulta de datos por AJAX sin recargar la página.',
-        tags: ['Desarrollo web', 'AJAX', 'Almacén'],
+        role: 'Desarrollador Web – Asistente de Sistemas',
+        text: 'La empresa tenía dos almacenes sin control en tiempo real y se perdían herramientas. Desarrollé el módulo de almacén y logística: entradas, salidas y devoluciones, control de merma, entrega de EPPs y herramientas al personal, y calibración de equipos con alertas de vencimiento.',
+        tags: ['PHP', 'AJAX', 'Logística'],
       },
     ],
   },
@@ -383,21 +383,29 @@ const es = {
     title: 'Stack',
     intro: 'Agrupado por área, sin porcentajes: lo que uso está en los proyectos.',
     groups: [
-      { id: 'backend', label: 'Backend', items: ['PHP', 'MVC propio (sin framework)', 'Laravel', 'Node.js con Express', 'APIs REST', 'PDO'] },
+      { id: 'backend', label: 'Backend', items: ['PHP', 'MVC propio (sin framework)', 'Laravel', 'Node.js con Express', 'APIs REST', 'PDO', 'PhpWord / FPDF'] },
       {
         id: 'frontend',
         label: 'Frontend',
-        items: ['HTML5', 'CSS3', 'JavaScript', 'jQuery', 'AJAX', 'Bootstrap', 'Tailwind CSS', 'React'],
+        items: ['HTML5', 'CSS3', 'JavaScript', 'jQuery', 'AJAX', 'Bootstrap', 'Tailwind CSS', 'React', 'Chart.js'],
       },
-      { id: 'db', label: 'Bases de datos', items: ['MySQL/MariaDB', 'MongoDB', 'PostgreSQL'] },
-      { id: 'cms', label: 'CMS', items: ['WordPress', 'Elementor'] },
-      { id: 'tools', label: 'Herramientas', items: ['Git', 'GitHub', 'Composer', 'npm', 'Postman', 'HostGator'] },
-      { id: 'data', label: 'Datos y analítica', items: ['Power BI (Power Query, DAX)'] },
+      { id: 'db', label: 'Bases de datos', items: ['MySQL/MariaDB', 'MongoDB', 'PostgreSQL', 'Firebase'] },
+      { id: 'cms', label: 'CMS', items: ['WordPress', 'Elementor', 'WooCommerce'] },
+      { id: 'tools', label: 'Herramientas', items: ['Git', 'GitHub', 'Composer', 'npm', 'Postman', 'HostGator', 'cPanel', 'XAMPP'] },
+      { id: 'data', label: 'Datos y analítica', items: ['Power BI (Power Query, DAX)', 'Python (pandas)'] },
       { id: 'marketing', label: 'Marketing', items: ['Google Ads'] },
     ],
     courses: {
       label: 'Por cursos',
-      items: ['Python (pandas, scikit-learn)', 'Vue.js', 'Spring Boot', 'Java', 'C++', 'Kotlin (desarrollo móvil)'],
+      items: [
+        'scikit-learn',
+        'TensorFlow (entrenamiento de modelos)',
+        'Vue.js',
+        'Spring Boot',
+        'Java',
+        'C++',
+        'Kotlin – Android con Google Maps, Firebase, Supabase y despliegue en Render',
+      ],
     },
   },
 
@@ -415,13 +423,57 @@ const es = {
     cards: [
       { value: 'UNI', label: 'Ciencia de la Computación · 8 ciclos culminados' },
       { value: '1.er', label: 'puesto de ingreso · Facultad de Ciencias (2019-1)' },
-      { value: 'EN', label: 'Inglés: lectura técnica' },
+      { value: 'EN', label: 'Inglés: intermedio (lectura de documentación técnica)' },
     ],
     lines: [
       'Ciencia de la Computación en la UNI, con 8 ciclos culminados.',
-      'Primer puesto de ingreso en la Facultad de Ciencias (2019-1). Inglés: lectura técnica.',
-      'Uso ChatGPT y Gemini como herramientas de desarrollo.',
+      'Primer puesto de ingreso en la Facultad de Ciencias (2019-1). Inglés: intermedio (lectura de documentación técnica).',
+      'Uso Claude, ChatGPT y Gemini como herramientas de desarrollo.',
     ],
+  },
+
+  certifications: {
+    kicker: 'Formación complementaria',
+    title: 'Certificaciones',
+    view: 'Ver certificado',
+    items: [
+      {
+        course: 'Procesamiento de Imágenes con OpenCV + IA',
+        org: 'Universidad Nacional de Ingeniería (UNI)',
+        year: '2025',
+        hours: '18 h',
+        file: 'certificados/opencv-ia-uni-2025.pdf',
+        topics: 'Segmentación · Mapas de profundidad · Tracking con IA',
+        icon: 'opencv',
+      },
+      {
+        course: 'Power BI',
+        org: 'CECAP – Cámara de Comercio e Industria de Apurímac',
+        year: '2024',
+        hours: '160 h',
+        file: 'certificados/powerbi-cecap-2024.pdf',
+        topics: 'DAX · Seguridad de informes · Dataflows · Servicio Power BI',
+        icon: 'powerbi',
+      },
+      {
+        course: 'Power BI Básico',
+        org: 'Universidad Nacional de Ingeniería (UNI)',
+        year: '2024',
+        hours: '16 h',
+        file: 'certificados/powerbi-basico-uni-2024.pdf',
+        topics: 'Power Query · ETL · Modelado de datos',
+        icon: 'powerbi',
+      },
+    ],
+    request: 'Certificado disponible a solicitud',
+    // Sin enlace ni archivo: el certificado contiene datos personales y no se publica.
+    private: {
+      course: 'Programación Web PHP',
+      org: 'Polo TIC Misiones',
+      year: '2021',
+      hours: '30 h',
+      icon: 'php',
+    },
   },
 
   contact: {
@@ -429,6 +481,8 @@ const es = {
     title: 'Contacto',
     headline: ['¿Tienes un proyecto', 'en mente?'],
     intro: 'Escríbeme por el canal que prefieras.',
+    recruiters: '¿Buscas un desarrollador para tu equipo? Tengo disponibilidad inmediata.',
+    cv: 'Descargar CV',
     channels: { email: 'Correo', whatsapp: 'WhatsApp', linkedin: 'LinkedIn', github: 'GitHub' },
     form: {
       title: 'Mensaje rápido por WhatsApp',
@@ -458,7 +512,7 @@ const en = {
 
   ui: {
     skip: 'Skip to content',
-    nav: ['Projects', 'Experience', 'Stack', 'About', 'Contact'].map((label, i) => ({
+    nav: ['Projects', 'Experience', 'Stack', 'About', 'Certifications', 'Contact'].map((label, i) => ({
       id: SECTION_IDS[i],
       label,
     })),
@@ -501,7 +555,7 @@ const en = {
   },
 
   hero: {
-    eyebrow: 'Lima, Peru · Open to remote positions',
+    eyebrow: 'Lima, Peru · Available immediately · Remote, hybrid or on-site',
     name: ['Piero', 'Estrada'],
     role: 'Full Stack Web Developer',
     roleTag: 'Full Stack Developer',
@@ -561,7 +615,7 @@ const en = {
     items: [
       { value: '900+', count: { to: 900, suffix: '+' }, text: 'PHP files in an ERP used by ~15 people' },
       { value: 'Up to 1 week → instant', text: 'to generate technical reports' },
-      { value: '1st place', text: 'in the admission ranking of the Faculty of Sciences, UNI (2019-1 intake)' },
+      { value: '3+', count: { to: 3, suffix: '+' }, text: 'years building systems with PHP and MySQL' },
     ],
   },
 
@@ -791,16 +845,16 @@ const en = {
       {
         period: 'Nov 2023 – Aug 2025',
         org: 'E-SYSTEM TIC PERU',
-        role: 'Full Stack Developer',
-        text: 'Led the development team (2 developers).',
-        tags: ['Technical leadership', 'Full stack', 'ERP'],
+        role: 'Full Stack Developer – Development Team Lead',
+        text: 'Led the evolution of the warehouse system into a custom ERP for Operations, HR, Integrated Management, IT, Logistics and Management, leading 2 developers and working in sprints. Automated technical maintenance reports (from up to a week to instant), built GPS-based attendance (MySQL + Firebase), an internal help desk with metrics and an executive dashboard.',
+        tags: ['Technical leadership', 'ERP', 'Sprints', 'PHP'],
       },
       {
         period: 'Jan 2023 – Oct 2023',
         org: 'E-SYSTEM TIC PERU',
-        role: 'Web Developer',
-        text: 'Warehouse management system for about 15 users, with AJAX data entry and lookup without page reloads.',
-        tags: ['Web development', 'AJAX', 'Warehouse'],
+        role: 'Web Developer – IT Assistant',
+        text: 'The company had two warehouses with no real-time control and tools were getting lost. I built the warehouse and logistics module: entries, exits and returns, shrinkage control, PPE and tool assignment to staff, and equipment calibration with expiration alerts.',
+        tags: ['PHP', 'AJAX', 'Logistics'],
       },
     ],
   },
@@ -818,17 +872,25 @@ const en = {
       {
         id: 'frontend',
         label: 'Frontend',
-        items: ['HTML5', 'CSS3', 'JavaScript', 'jQuery', 'AJAX', 'Bootstrap', 'Tailwind CSS', 'React'],
+        items: ['HTML5', 'CSS3', 'JavaScript', 'jQuery', 'AJAX', 'Bootstrap', 'Tailwind CSS', 'React', 'Chart.js'],
       },
-      { id: 'db', label: 'Databases', items: ['MySQL/MariaDB', 'MongoDB', 'PostgreSQL'] },
-      { id: 'cms', label: 'CMS', items: ['WordPress', 'Elementor'] },
-      { id: 'tools', label: 'Tools', items: ['Git', 'GitHub', 'Composer', 'npm', 'Postman', 'HostGator'] },
-      { id: 'data', label: 'Data and analytics', items: ['Power BI (Power Query, DAX)'] },
+      { id: 'db', label: 'Databases', items: ['MySQL/MariaDB', 'MongoDB', 'PostgreSQL', 'Firebase'] },
+      { id: 'cms', label: 'CMS', items: ['WordPress', 'Elementor', 'WooCommerce'] },
+      { id: 'tools', label: 'Tools', items: ['Git', 'GitHub', 'Composer', 'npm', 'Postman', 'HostGator', 'cPanel', 'XAMPP'] },
+      { id: 'data', label: 'Data and analytics', items: ['Power BI (Power Query, DAX)', 'Python (pandas)'] },
       { id: 'marketing', label: 'Marketing', items: ['Google Ads'] },
     ],
     courses: {
       label: 'From coursework',
-      items: ['Python (pandas, scikit-learn)', 'Vue.js', 'Spring Boot', 'Java', 'C++', 'Kotlin (mobile development)'],
+      items: [
+        'scikit-learn',
+        'TensorFlow (model training)',
+        'Vue.js',
+        'Spring Boot',
+        'Java',
+        'C++',
+        'Kotlin – Android with Google Maps, Firebase, Supabase and Render deployment',
+      ],
     },
   },
 
@@ -846,13 +908,57 @@ const en = {
     cards: [
       { value: 'UNI', label: 'Computer Science · 8 semesters completed' },
       { value: '1st', label: 'place in admission · Faculty of Sciences (2019-1)' },
-      { value: 'EN', label: 'English: technical reading' },
+      { value: 'EN', label: 'English: intermediate (technical documentation reading)' },
     ],
     lines: [
       'Computer Science at UNI, with 8 semesters completed.',
-      'Ranked 1st in admission to the Faculty of Sciences (2019-1). English: technical reading proficiency.',
-      'I use ChatGPT and Gemini as development tools.',
+      'Ranked 1st in admission to the Faculty of Sciences (2019-1). English: intermediate (technical documentation reading).',
+      'I use Claude, ChatGPT and Gemini as development tools.',
     ],
+  },
+
+  certifications: {
+    kicker: 'Additional training',
+    title: 'Certifications',
+    view: 'View certificate',
+    items: [
+      {
+        course: 'Image Processing with OpenCV + AI',
+        org: 'National University of Engineering (UNI)',
+        year: '2025',
+        hours: '18 h',
+        file: 'certificados/opencv-ia-uni-2025.pdf',
+        topics: 'Segmentation · Depth maps · AI tracking',
+        icon: 'opencv',
+      },
+      {
+        course: 'Power BI',
+        org: 'CECAP – Chamber of Commerce and Industry of Apurímac',
+        year: '2024',
+        hours: '160 h',
+        file: 'certificados/powerbi-cecap-2024.pdf',
+        topics: 'DAX · Report security · Dataflows · Power BI Service',
+        icon: 'powerbi',
+      },
+      {
+        course: 'Power BI Basics',
+        org: 'National University of Engineering (UNI)',
+        year: '2024',
+        hours: '16 h',
+        file: 'certificados/powerbi-basico-uni-2024.pdf',
+        topics: 'Power Query · ETL · Data modeling',
+        icon: 'powerbi',
+      },
+    ],
+    request: 'Certificate available on request',
+    // No link or file: the certificate contains personal data and is not published.
+    private: {
+      course: 'PHP Web Programming',
+      org: 'Polo TIC Misiones',
+      year: '2021',
+      hours: '30 h',
+      icon: 'php',
+    },
   },
 
   contact: {
@@ -860,6 +966,8 @@ const en = {
     title: 'Contact',
     headline: ['Got a project', 'in mind?'],
     intro: 'Reach me through whichever channel you prefer.',
+    recruiters: 'Looking for a developer for your team? I’m available immediately.',
+    cv: 'Download CV',
     channels: { email: 'Email', whatsapp: 'WhatsApp', linkedin: 'LinkedIn', github: 'GitHub' },
     form: {
       title: 'Quick message via WhatsApp',

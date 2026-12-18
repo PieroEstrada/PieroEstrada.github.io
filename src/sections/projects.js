@@ -171,8 +171,8 @@ function row(p, t, ctx) {
         p.sites,
         (s, i) => `
         <li class="site-card glass" data-reveal data-spot style="--d:${i}">
-          ${renderFrame({ file: s.file, host: s.domain, alt: `${t.ui.shotAlt} ${s.domain}` }, t, ctx)}
-          <h4 class="mt-5 font-mono text-[0.9375rem] text-ink">${esc(s.domain)}</h4>
+          ${ctx.images?.[s.file] ? renderFrame({ file: s.file, host: s.domain, alt: `${t.ui.shotAlt} ${s.domain}` }, t, ctx) : ''}
+          <h4 class="${ctx.images?.[s.file] ? 'mt-5' : 'mt-1.5'} font-mono text-[0.9375rem] text-ink">${esc(s.domain)}</h4>
           <p class="mt-2 grow text-[0.9375rem] text-muted">${esc(s.desc)}</p>
           <p class="mt-4">${extLink(
             s.href,

@@ -21,14 +21,18 @@ export function renderContact(t) {
     <div class="contact-glow" aria-hidden="true"></div>
     <div class="container-page">
       <div class="section-head" data-reveal>
-        <span class="section-ghost" aria-hidden="true" data-parallax="0.12">06</span>
-        <p class="kicker"><span class="nums">06</span><span class="kicker-line" aria-hidden="true"></span>${esc(c.kicker)}</p>
+        <span class="section-ghost" aria-hidden="true" data-parallax="0.12">07</span>
+        <p class="kicker"><span class="nums">07</span><span class="kicker-line" aria-hidden="true"></span>${esc(c.kicker)}</p>
         <h2 id="contacto-title" tabindex="-1" class="sr-only">${esc(c.title)}</h2>
         <p class="contact-headline" aria-hidden="false">
           <span class="block">${words(c.headline[0])}</span>
           <span class="block text-gradient">${words(c.headline[1], c.headline[0].split(' ').length)}</span>
         </p>
         <p class="mt-6 max-w-md text-lg text-muted">${esc(c.intro)}</p>
+        <div class="mt-6 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
+          <p class="max-w-md text-ink">${esc(c.recruiters)}</p>
+          <a class="btn btn-ghost shrink-0" href="${links.cv}" download data-magnetic>${icons.download()}<span>${esc(c.cv)}</span></a>
+        </div>
       </div>
       <div class="mt-14 grid gap-6 lg:grid-cols-12">
         <ul class="grid gap-4 sm:grid-cols-2 lg:col-span-7">
