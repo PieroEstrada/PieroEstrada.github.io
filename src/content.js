@@ -394,6 +394,7 @@ const es = {
       { id: 'tools', label: 'Herramientas', items: ['Git', 'GitHub', 'Composer', 'npm', 'Postman', 'HostGator', 'cPanel', 'XAMPP'] },
       { id: 'data', label: 'Datos y analítica', items: ['Power BI (Power Query, DAX)', 'Python (pandas)'] },
       { id: 'marketing', label: 'Marketing', items: ['Google Ads'] },
+      { id: 'ai', label: 'Herramientas de IA', items: ['Claude', 'ChatGPT', 'Gemini', 'ElevenLabs'] },
     ],
     courses: {
       label: 'Por cursos',
@@ -428,7 +429,7 @@ const es = {
     lines: [
       'Ciencia de la Computación en la UNI, con 8 ciclos culminados.',
       'Primer puesto de ingreso en la Facultad de Ciencias (2019-1). Inglés: intermedio (lectura de documentación técnica).',
-      'Uso Claude, ChatGPT y Gemini como herramientas de desarrollo.',
+      'Me encargo del ciclo completo: levanto requerimientos, diseño la base de datos y la arquitectura, desarrollo y despliego en producción.',
     ],
   },
 
@@ -879,6 +880,7 @@ const en = {
       { id: 'tools', label: 'Tools', items: ['Git', 'GitHub', 'Composer', 'npm', 'Postman', 'HostGator', 'cPanel', 'XAMPP'] },
       { id: 'data', label: 'Data and analytics', items: ['Power BI (Power Query, DAX)', 'Python (pandas)'] },
       { id: 'marketing', label: 'Marketing', items: ['Google Ads'] },
+      { id: 'ai', label: 'AI tools', items: ['Claude', 'ChatGPT', 'Gemini', 'ElevenLabs'] },
     ],
     courses: {
       label: 'From coursework',
@@ -913,7 +915,7 @@ const en = {
     lines: [
       'Computer Science at UNI, with 8 semesters completed.',
       'Ranked 1st in admission to the Faculty of Sciences (2019-1). English: intermediate (technical documentation reading).',
-      'I use Claude, ChatGPT and Gemini as development tools.',
+      'I own the full cycle: gathering requirements, designing the database and architecture, building and deploying to production.',
     ],
   },
 

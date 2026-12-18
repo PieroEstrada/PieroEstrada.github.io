@@ -9,11 +9,12 @@ const LAYOUT = {
   db: 'lg:col-span-4 accent-lime',
   cms: 'lg:col-span-3 accent-orange',
   data: 'lg:col-span-5 accent-lime',
-  tools: 'lg:col-span-8 accent-blue',
-  marketing: 'lg:col-span-4 accent-orange',
+  tools: 'lg:col-span-5 accent-blue',
+  ai: 'lg:col-span-4 accent-violet',
+  marketing: 'lg:col-span-3 accent-orange',
 };
-// Orden visual de las tarjetas (filas de 12 columnas: 6+6, 4+3+5, 8+4).
-const ORDER = ['backend', 'frontend', 'db', 'cms', 'data', 'tools', 'marketing'];
+// Orden visual de las tarjetas (filas de 12 columnas: 6+6, 4+3+5, 5+4+3).
+const ORDER = ['backend', 'frontend', 'db', 'cms', 'data', 'tools', 'ai', 'marketing'];
 
 const tile = (name) => {
   const ic = techIcon(name);

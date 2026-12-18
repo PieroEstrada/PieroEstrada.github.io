@@ -34,6 +34,9 @@ import {
   siXampp,
   siTensorflow,
   siScikitlearn,
+  siClaude,
+  siGooglegemini,
+  siElevenlabs,
 } from 'simple-icons';
 import { esc } from '../lib/dom.js';
 
@@ -72,6 +75,9 @@ const MAP = [
   ['Kotlin', siKotlin],
   ['TensorFlow', siTensorflow],
   ['scikit-learn', siScikitlearn],
+  ['Claude', siClaude],
+  ['Gemini', siGooglegemini],
+  ['ElevenLabs', siElevenlabs],
 ];
 
 // Monogramas para lo que no tiene ícono de marca.
@@ -84,6 +90,7 @@ const MONO = {
   HostGator: 'HG',
   Composer: 'CMP', // el ícono oficial pesa ~40 KB: no compensa
   'Power BI': 'BI',
+  ChatGPT: 'GPT', // sin ícono libre de marca
   PhpWord: 'DOC', // PhpWord / FPDF: generación de documentos Word y PDF
 };
 
