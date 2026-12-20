@@ -2139,9 +2139,28 @@
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
   }
+  /* 4 tarjetas: 1 columna en móvil, 2×2 en tablet y una sola fila de 4 en escritorio */
   @media (min-width: 1024px) {
     .cert-grid {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1rem;
+    }
+    .cert-grid .cert-card {
+      padding: 1.5rem;
+    }
+    .cert-grid .cert-card h3 {
+      font-size: 1.3125rem;
+    }
+  }
+  @media (min-width: 1280px) {
+    .cert-grid {
+      gap: 1.25rem;
+    }
+    .cert-grid .cert-card {
+      padding: 1.75rem;
+    }
+    .cert-grid .cert-card h3 {
+      font-size: 1.5rem;
     }
   }
   .cert-card {

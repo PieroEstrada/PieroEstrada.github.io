@@ -7,7 +7,7 @@ const ACCENTS = ['violet', 'lime', 'blue', 'orange'];
 const ICONS = { opencv: icons.layers, powerbi: icons.chart, php: icons.code };
 
 const card = (it, i, action) => `
-  <li class="cert-card glass accent-${ACCENTS[i % ACCENTS.length]}" data-reveal data-spot style="--d:${i % 3}">
+  <li class="cert-card glass accent-${ACCENTS[i % ACCENTS.length]}" data-reveal data-spot style="--d:${i % 4}">
     <div class="flex items-center justify-between gap-3">
       <span class="cert-icon" aria-hidden="true">${(ICONS[it.icon] || icons.code)(22)}</span>
       <span class="label-mono nums">${esc(it.year)} · ${esc(it.hours)}</span>
