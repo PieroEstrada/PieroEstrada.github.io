@@ -167,8 +167,8 @@ const es = {
           'Carga masiva desde Excel',
         ],
         stack: 'PHP 8.2 · MySQL/MariaDB con PDO · Tailwind CSS · JavaScript · Apache',
-        links: [{ label: 'Ver demo', href: 'https://bk.inmuno.lat' }],
-        host: 'bk.inmuno.lat',
+        links: [{ label: 'Ver demo', href: 'https://bk.saludimm.com' }],
+        host: 'bk.saludimm.com',
         carousel: { label: 'Recorrido por Bell Kairos' },
         shots: [
           { file: 'bellkairos-dashboard.webp', caption: 'Dashboard: ventas, clientes atendidos, servicios y stock bajo' },
@@ -655,8 +655,8 @@ const en = {
           'Bulk import from Excel',
         ],
         stack: 'PHP 8.2 · MySQL/MariaDB with PDO · Tailwind CSS · JavaScript · Apache',
-        links: [{ label: 'View demo', href: 'https://bk.inmuno.lat' }],
-        host: 'bk.inmuno.lat',
+        links: [{ label: 'View demo', href: 'https://bk.saludimm.com' }],
+        host: 'bk.saludimm.com',
         carousel: { label: 'A tour of Bell Kairos' },
         shots: [
           { file: 'bellkairos-dashboard.webp', caption: 'Dashboard: sales, clients served, services and low stock' },
